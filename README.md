@@ -107,3 +107,7 @@ Built as a hands-on AI/ML and data analytics project using Python, machine learn
 
 ### AI/ML Intelligence
 ![AI/ML Intelligence](assets/ai_ml_intelligence.png)
+
+## 🚀 Live Demo
+
+[Open AI Career Intelligence Dashboard](https://ai-career-intelligence-ohhsymdfggmbtl3ipc7ccf.streamlit.app/)
