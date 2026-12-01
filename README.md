@@ -2,6 +2,10 @@
 
 An interactive data-driven career intelligence platform built using Python, Streamlit and Machine Learning to explore job-market trends, analyze skill gaps and recommend relevant job opportunities.
 
+## 🚀 Live Demo
+
+**[Click here to explore the AI Career Intelligence Dashboard](https://ai-career-intelligence-ohhsymdfggmbtl3ipc7ccf.streamlit.app/)**
+
 ## 📌 Project Overview
 
 AI Career Intelligence Dashboard helps users explore job-market data, understand frequently mentioned skills, compare their skills against job roles and discover relevant job opportunities.
