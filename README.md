@@ -90,3 +90,20 @@ The objective of this project is to combine data analytics and machine learning 
 ## 👩‍💻 Developer
 
 Built as a hands-on AI/ML and data analytics project using Python, machine learning and Streamlit.
+
+## 📸 Project Screenshots
+
+### Dashboard
+![Dashboard](assets/dashboard.png)
+
+### Job Market Analysis
+![Job Market Analysis](assets/market_analysis.png)
+
+### Skill Gap Analyzer
+![Skill Gap Analyzer](assets/skill_gap.png)
+
+### Job Recommendations
+![Job Recommendations](assets/recommendations.png)
+
+### AI/ML Intelligence
+![AI/ML Intelligence](assets/ai_ml_intelligence.png)
