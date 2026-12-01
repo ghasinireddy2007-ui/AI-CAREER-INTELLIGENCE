@@ -1,2 +1,92 @@
-# AI-CAREER-INTELLIGENCE
-Analysing AI job market data to uncover in-demand skills, salary trends and career insights using Python, pandas and scikit-learn.
+# 🚀 AI Career Intelligence Dashboard
+
+An interactive data-driven career intelligence platform built using Python, Streamlit and Machine Learning to explore job-market trends, analyze skill gaps and recommend relevant job opportunities.
+
+## 📌 Project Overview
+
+AI Career Intelligence Dashboard helps users explore job-market data, understand frequently mentioned skills, compare their skills against job roles and discover relevant job opportunities.
+
+The application combines data analytics, machine-learning models and interactive visualizations into a single dashboard.
+
+## ✨ Features
+
+- **Job Market Dashboard:** Explore job postings, companies, locations and salaries.
+- **Career Skill Gap Analyzer:** Compare existing skills against target-role skill lists.
+- **Job Recommendation Engine:** Recommend jobs using TF-IDF and cosine similarity.
+- **Smart Job Matching:** Rank jobs according to skill overlap.
+- **Personalized Career Roadmap:** Explore learning suggestions for selected roles.
+- **Salary Prediction:** Predict salary values using a Random Forest model trained on sample data.
+- **Machine Learning Model Comparison:** Compare Linear Regression, Decision Tree and Random Forest.
+- **Real-World Job Market Analysis:** Explore a larger job dataset.
+- **AI/ML Career Intelligence:** Explore AI/ML job postings and frequently mentioned skills.
+- **AI/ML Skill Gap Analysis:** Compare skills with keyword-based market demand.
+
+## 🛠️ Tech Stack
+
+- Python
+- Streamlit
+- Pandas
+- Plotly
+- Scikit-learn
+- TF-IDF
+- Cosine Similarity
+- Random Forest
+- Linear Regression
+- Decision Tree
+
+## 📂 Project Structure
+
+AI-CAREER-INTELLIGENCE/
+
+├── app.py
+
+├── data/
+
+│   ├── jobs.csv
+
+│   └── real_jobs_cleaned.csv
+
+├── notebooks/
+
+└── README.md
+
+## ▶️ How to Run
+
+1. Clone the repository.
+
+2. Install the dependencies:
+
+   pip install streamlit pandas plotly scikit-learn
+
+3. Run the application:
+
+   streamlit run app.py
+
+4. Open the local URL provided by Streamlit.
+
+## 🤖 Machine Learning
+
+The project includes:
+
+- TF-IDF vectorization
+- Cosine similarity-based job recommendations
+- Random Forest salary prediction
+- Linear Regression
+- Decision Tree Regression
+- Skill overlap-based matching
+
+## 📊 Data Analysis
+
+The dashboard uses job-posting datasets to explore job titles, companies, locations, salaries and skills.
+
+Skill-demand results are based on keyword mentions in the available dataset and should not be interpreted as verified hiring requirements.
+
+Salary prediction results are experimental and depend on the training dataset.
+
+## 🎯 Objective
+
+The objective of this project is to combine data analytics and machine learning to build an interactive tool that helps users explore career opportunities and identify skills they may want to develop.
+
+## 👩‍💻 Developer
+
+Built as a hands-on AI/ML and data analytics project using Python, machine learning and Streamlit.

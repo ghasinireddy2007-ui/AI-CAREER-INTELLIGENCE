@@ -4,3 +4,193 @@ Python Intern,Amazon,Hyderabad,Python;SQL;Git,20000
 ML Intern,Microsoft,Hyderabad,Python;ML;NumPy,30000
 Data Intern,Startup A,Chennai,Python;Pandas;SQL,12000
 AI Intern,Startup B,Hyderabad,Python;ML;Deep Learning,15000
+Software Engineer,Microsoft,Delhi,Python;DSA;OOP;Git,37000
+AI Engineer,Amazon,Delhi,Python;Machine Learning;TensorFlow;Deep Learning,54000
+Software Engineer,Google,Mumbai,Python;DSA;OOP;Git,64000
+Data Scientist,Google,Bengaluru,Python;SQL;Machine Learning;Pandas,36000
+Python Developer,IBM,Bengaluru,Python;OOP;SQL;Docker,26000
+Software Engineer,Accenture,Bengaluru,Python;DSA;OOP;Git,64000
+Python Developer,Cognizant,Noida,Python;Django;SQL;Git,42000
+Data Engineer,Flipkart,Pune,Python;Spark;SQL;Docker,45000
+Machine Learning Engineer,TCS,Noida,Python;TensorFlow;Deep Learning;NumPy,49000
+Data Scientist,Accenture,Hyderabad,Python;Statistics;NumPy;Deep Learning,40000
+Data Engineer,Tech Mahindra,Chennai,Python;SQL;ETL;AWS,57000
+Software Engineer,IBM,Hyderabad,Python;DSA;OOP;Git,59000
+Data Scientist,Infosys,Noida,Python;SQL;Scikit-learn;Data Analysis,70000
+Python Developer,Tech Mahindra,Bengaluru,Python;OOP;SQL;Docker,48000
+Data Scientist,Zoho,Bengaluru,Python;Statistics;NumPy;Deep Learning,37000
+Data Scientist,Google,Pune,Python;Statistics;NumPy;Deep Learning,49000
+Data Analyst,Wipro,Bengaluru,Python;Pandas;Data Visualization;SQL,45000
+Machine Learning Engineer,Zoho,Chennai,Python;PyTorch;NLP;Pandas,53000
+Software Engineer,Tech Mahindra,Delhi,Java;DSA;SQL;Git,34000
+Python Developer,Amazon,Pune,Python;Flask;REST API;Git,40000
+Machine Learning Engineer,Flipkart,Mumbai,Python;Scikit-learn;Machine Learning;SQL,80000
+Software Engineer,Cognizant,Noida,Java;DSA;SQL;Git,50000
+AI Engineer,Cognizant,Chennai,Python;PyTorch;NLP;NumPy,42000
+Machine Learning Engineer,TCS,Mumbai,Python;PyTorch;NLP;Pandas,44000
+Machine Learning Engineer,Zoho,Pune,Python;TensorFlow;Deep Learning;NumPy,53000
+Software Engineer,Amazon,Chennai,Java;DSA;SQL;Git,59000
+AI Engineer,IBM,Chennai,Python;LLMs;Machine Learning;SQL,75000
+Python Developer,Tech Mahindra,Pune,Python;Flask;REST API;Git,52000
+AI Engineer,IBM,Pune,Python;Machine Learning;TensorFlow;Deep Learning,48000
+Data Engineer,Google,Bengaluru,SQL;Airflow;AWS;Data Pipelines,38000
+AI Engineer,Accenture,Mumbai,Python;Machine Learning;TensorFlow;Deep Learning,83000
+Data Analyst,Tech Mahindra,Pune,Excel;Tableau;SQL;Statistics,37000
+Machine Learning Engineer,Microsoft,Delhi,Python;PyTorch;NLP;Pandas,75000
+Data Scientist,Cognizant,Chennai,Python;SQL;Scikit-learn;Data Analysis,69000
+Machine Learning Engineer,Infosys,Pune,Python;Scikit-learn;Machine Learning;SQL,47000
+Data Analyst,Flipkart,Delhi,Python;Pandas;Data Visualization;SQL,25000
+Python Developer,IBM,Hyderabad,Python;OOP;SQL;Docker,36000
+Machine Learning Engineer,IBM,Mumbai,Python;Scikit-learn;Machine Learning;SQL,80000
+AI Engineer,Cognizant,Bengaluru,Python;LLMs;Machine Learning;SQL,63000
+Data Engineer,Microsoft,Mumbai,Python;Spark;SQL;Docker,68000
+Data Analyst,Google,Chennai,Python;Pandas;Data Visualization;SQL,25000
+AI Engineer,TCS,Mumbai,Python;Machine Learning;TensorFlow;Deep Learning,43000
+Data Scientist,Google,Noida,Python;SQL;Scikit-learn;Data Analysis,66000
+Data Engineer,Amazon,Delhi,Python;Spark;SQL;Docker,43000
+Python Developer,Infosys,Mumbai,Python;OOP;SQL;Docker,35000
+Data Analyst,TCS,Mumbai,Excel;Tableau;SQL;Statistics,55000
+Software Engineer,Flipkart,Chennai,Python;DSA;OOP;Git,42000
+Software Engineer,Deloitte,Mumbai,Python;DSA;OOP;Git,53000
+Data Scientist,TCS,Hyderabad,Python;Statistics;NumPy;Deep Learning,50000
+Data Scientist,IBM,Bengaluru,Python;SQL;Scikit-learn;Data Analysis,72000
+AI Engineer,Google,Delhi,Python;LLMs;Machine Learning;SQL,40000
+Data Scientist,Google,Hyderabad,Python;Statistics;NumPy;Deep Learning,49000
+Data Scientist,TCS,Chennai,Python;SQL;Scikit-learn;Data Analysis,67000
+Data Analyst,IBM,Bengaluru,Excel;Tableau;SQL;Statistics,31000
+Python Developer,TCS,Noida,Python;Flask;REST API;Git,55000
+Data Engineer,TCS,Hyderabad,Python;SQL;ETL;AWS,61000
+Software Engineer,Wipro,Pune,Python;DSA;OOP;Git,57000
+Data Analyst,Flipkart,Hyderabad,Excel;Tableau;SQL;Statistics,52000
+Software Engineer,Microsoft,Pune,Java;Spring Boot;SQL;Docker,36000
+Machine Learning Engineer,TCS,Bengaluru,Python;Scikit-learn;Machine Learning;SQL,46000
+Python Developer,Amazon,Pune,Python;Django;SQL;Git,53000
+Machine Learning Engineer,TCS,Noida,Python;Scikit-learn;Machine Learning;SQL,69000
+Data Analyst,IBM,Hyderabad,SQL;Excel;Power BI;Python,50000
+Software Engineer,Microsoft,Hyderabad,Java;DSA;SQL;Git,64000
+AI Engineer,Deloitte,Pune,Python;Machine Learning;TensorFlow;Deep Learning,66000
+Data Engineer,Microsoft,Bengaluru,Python;Spark;SQL;Docker,60000
+Data Scientist,Infosys,Noida,Python;Statistics;NumPy;Deep Learning,59000
+Machine Learning Engineer,Flipkart,Delhi,Python;PyTorch;NLP;Pandas,67000
+Software Engineer,Amazon,Bengaluru,Python;DSA;OOP;Git,61000
+AI Engineer,Tech Mahindra,Delhi,Python;LLMs;Machine Learning;SQL,43000
+Data Scientist,Microsoft,Hyderabad,Python;SQL;Scikit-learn;Data Analysis,55000
+Data Analyst,IBM,Bengaluru,SQL;Excel;Power BI;Python,41000
+Python Developer,Amazon,Hyderabad,Python;OOP;SQL;Docker,30000
+Data Scientist,Accenture,Hyderabad,Python;SQL;Scikit-learn;Data Analysis,50000
+AI Engineer,Tech Mahindra,Hyderabad,Python;LLMs;Machine Learning;SQL,77000
+Data Scientist,Zoho,Mumbai,Python;SQL;Scikit-learn;Data Analysis,61000
+Python Developer,Infosys,Bengaluru,Python;OOP;SQL;Docker,45000
+Software Engineer,TCS,Chennai,Python;DSA;OOP;Git,50000
+AI Engineer,Zoho,Chennai,Python;PyTorch;NLP;NumPy,82000
+Machine Learning Engineer,Microsoft,Pune,Python;PyTorch;NLP;Pandas,44000
+Python Developer,Google,Mumbai,Python;Django;SQL;Git,31000
+Python Developer,Amazon,Chennai,Python;Django;SQL;Git,41000
+AI Engineer,Infosys,Bengaluru,Python;PyTorch;NLP;NumPy,63000
+Data Engineer,Flipkart,Chennai,SQL;Airflow;AWS;Data Pipelines,69000
+Data Engineer,Microsoft,Delhi,SQL;Airflow;AWS;Data Pipelines,68000
+Machine Learning Engineer,Amazon,Chennai,Python;Scikit-learn;Machine Learning;SQL,46000
+Data Scientist,Amazon,Chennai,Python;Statistics;NumPy;Deep Learning,70000
+Python Developer,Flipkart,Chennai,Python;Django;SQL;Git,38000
+Software Engineer,Infosys,Mumbai,Python;DSA;OOP;Git,70000
+Machine Learning Engineer,Google,Delhi,Python;TensorFlow;Deep Learning;NumPy,43000
+Data Engineer,Microsoft,Hyderabad,Python;Spark;SQL;Docker,52000
+Data Engineer,Zoho,Chennai,Python;SQL;ETL;AWS,43000
+Software Engineer,IBM,Delhi,Python;DSA;OOP;Git,58000
+Python Developer,Google,Hyderabad,Python;OOP;SQL;Docker,25000
+AI Engineer,Microsoft,Noida,Python;PyTorch;NLP;NumPy,74000
+Software Engineer,Microsoft,Delhi,Python;DSA;OOP;Git,37000
+AI Engineer,Amazon,Delhi,Python;Machine Learning;TensorFlow;Deep Learning,54000
+Software Engineer,Google,Mumbai,Python;DSA;OOP;Git,64000
+Data Scientist,Google,Bengaluru,Python;SQL;Machine Learning;Pandas,36000
+Python Developer,IBM,Bengaluru,Python;OOP;SQL;Docker,26000
+Software Engineer,Accenture,Bengaluru,Python;DSA;OOP;Git,64000
+Python Developer,Cognizant,Noida,Python;Django;SQL;Git,42000
+Data Engineer,Flipkart,Pune,Python;Spark;SQL;Docker,45000
+Machine Learning Engineer,TCS,Noida,Python;TensorFlow;Deep Learning;NumPy,49000
+Data Scientist,Accenture,Hyderabad,Python;Statistics;NumPy;Deep Learning,40000
+Data Engineer,Tech Mahindra,Chennai,Python;SQL;ETL;AWS,57000
+Software Engineer,IBM,Hyderabad,Python;DSA;OOP;Git,59000
+Data Scientist,Infosys,Noida,Python;SQL;Scikit-learn;Data Analysis,70000
+Python Developer,Tech Mahindra,Bengaluru,Python;OOP;SQL;Docker,48000
+Data Scientist,Zoho,Bengaluru,Python;Statistics;NumPy;Deep Learning,37000
+Data Scientist,Google,Pune,Python;Statistics;NumPy;Deep Learning,49000
+Data Analyst,Wipro,Bengaluru,Python;Pandas;Data Visualization;SQL,45000
+Machine Learning Engineer,Zoho,Chennai,Python;PyTorch;NLP;Pandas,53000
+Software Engineer,Tech Mahindra,Delhi,Java;DSA;SQL;Git,34000
+Python Developer,Amazon,Pune,Python;Flask;REST API;Git,40000
+Machine Learning Engineer,Flipkart,Mumbai,Python;Scikit-learn;Machine Learning;SQL,80000
+Software Engineer,Cognizant,Noida,Java;DSA;SQL;Git,50000
+AI Engineer,Cognizant,Chennai,Python;PyTorch;NLP;NumPy,42000
+Machine Learning Engineer,TCS,Mumbai,Python;PyTorch;NLP;Pandas,44000
+Machine Learning Engineer,Zoho,Pune,Python;TensorFlow;Deep Learning;NumPy,53000
+Software Engineer,Amazon,Chennai,Java;DSA;SQL;Git,59000
+AI Engineer,IBM,Chennai,Python;LLMs;Machine Learning;SQL,75000
+Python Developer,Tech Mahindra,Pune,Python;Flask;REST API;Git,52000
+AI Engineer,IBM,Pune,Python;Machine Learning;TensorFlow;Deep Learning,48000
+Data Engineer,Google,Bengaluru,SQL;Airflow;AWS;Data Pipelines,38000
+AI Engineer,Accenture,Mumbai,Python;Machine Learning;TensorFlow;Deep Learning,83000
+Data Analyst,Tech Mahindra,Pune,Excel;Tableau;SQL;Statistics,37000
+Machine Learning Engineer,Microsoft,Delhi,Python;PyTorch;NLP;Pandas,75000
+Data Scientist,Cognizant,Chennai,Python;SQL;Scikit-learn;Data Analysis,69000
+Machine Learning Engineer,Infosys,Pune,Python;Scikit-learn;Machine Learning;SQL,47000
+Data Analyst,Flipkart,Delhi,Python;Pandas;Data Visualization;SQL,25000
+Python Developer,IBM,Hyderabad,Python;OOP;SQL;Docker,36000
+Machine Learning Engineer,IBM,Mumbai,Python;Scikit-learn;Machine Learning;SQL,80000
+AI Engineer,Cognizant,Bengaluru,Python;LLMs;Machine Learning;SQL,63000
+Data Engineer,Microsoft,Mumbai,Python;Spark;SQL;Docker,68000
+Data Analyst,Google,Chennai,Python;Pandas;Data Visualization;SQL,25000
+AI Engineer,TCS,Mumbai,Python;Machine Learning;TensorFlow;Deep Learning,43000
+Data Scientist,Google,Noida,Python;SQL;Scikit-learn;Data Analysis,66000
+Data Engineer,Amazon,Delhi,Python;Spark;SQL;Docker,43000
+Python Developer,Infosys,Mumbai,Python;OOP;SQL;Docker,35000
+Data Analyst,TCS,Mumbai,Excel;Tableau;SQL;Statistics,55000
+Software Engineer,Flipkart,Chennai,Python;DSA;OOP;Git,42000
+Software Engineer,Deloitte,Mumbai,Python;DSA;OOP;Git,53000
+Data Scientist,TCS,Hyderabad,Python;Statistics;NumPy;Deep Learning,50000
+Data Scientist,IBM,Bengaluru,Python;SQL;Scikit-learn;Data Analysis,72000
+AI Engineer,Google,Delhi,Python;LLMs;Machine Learning;SQL,40000
+Data Scientist,Google,Hyderabad,Python;Statistics;NumPy;Deep Learning,49000
+Data Scientist,TCS,Chennai,Python;SQL;Scikit-learn;Data Analysis,67000
+Data Analyst,IBM,Bengaluru,Excel;Tableau;SQL;Statistics,31000
+Python Developer,TCS,Noida,Python;Flask;REST API;Git,55000
+Data Engineer,TCS,Hyderabad,Python;SQL;ETL;AWS,61000
+Software Engineer,Wipro,Pune,Python;DSA;OOP;Git,57000
+Data Analyst,Flipkart,Hyderabad,Excel;Tableau;SQL;Statistics,52000
+Software Engineer,Microsoft,Pune,Java;Spring Boot;SQL;Docker,36000
+Machine Learning Engineer,TCS,Bengaluru,Python;Scikit-learn;Machine Learning;SQL,46000
+Python Developer,Amazon,Pune,Python;Django;SQL;Git,53000
+Machine Learning Engineer,TCS,Noida,Python;Scikit-learn;Machine Learning;SQL,69000
+Data Analyst,IBM,Hyderabad,SQL;Excel;Power BI;Python,50000
+Software Engineer,Microsoft,Hyderabad,Java;DSA;SQL;Git,64000
+AI Engineer,Deloitte,Pune,Python;Machine Learning;TensorFlow;Deep Learning,66000
+Data Engineer,Microsoft,Bengaluru,Python;Spark;SQL;Docker,60000
+Data Scientist,Infosys,Noida,Python;Statistics;NumPy;Deep Learning,59000
+Machine Learning Engineer,Flipkart,Delhi,Python;PyTorch;NLP;Pandas,67000
+Software Engineer,Amazon,Bengaluru,Python;DSA;OOP;Git,61000
+AI Engineer,Tech Mahindra,Delhi,Python;LLMs;Machine Learning;SQL,43000
+Data Scientist,Microsoft,Hyderabad,Python;SQL;Scikit-learn;Data Analysis,55000
+Data Analyst,IBM,Bengaluru,SQL;Excel;Power BI;Python,41000
+Python Developer,Amazon,Hyderabad,Python;OOP;SQL;Docker,30000
+Data Scientist,Accenture,Hyderabad,Python;SQL;Scikit-learn;Data Analysis,50000
+AI Engineer,Tech Mahindra,Hyderabad,Python;LLMs;Machine Learning;SQL,77000
+Data Scientist,Zoho,Mumbai,Python;SQL;Scikit-learn;Data Analysis,61000
+Python Developer,Infosys,Bengaluru,Python;OOP;SQL;Docker,45000
+Software Engineer,TCS,Chennai,Python;DSA;OOP;Git,50000
+AI Engineer,Zoho,Chennai,Python;PyTorch;NLP;NumPy,82000
+Machine Learning Engineer,Microsoft,Pune,Python;PyTorch;NLP;Pandas,44000
+Python Developer,Google,Mumbai,Python;Django;SQL;Git,31000
+Python Developer,Amazon,Chennai,Python;Django;SQL;Git,41000
+AI Engineer,Infosys,Bengaluru,Python;PyTorch;NLP;NumPy,63000
+Data Engineer,Flipkart,Chennai,SQL;Airflow;AWS;Data Pipelines,69000
+Data Engineer,Microsoft,Delhi,SQL;Airflow;AWS;Data Pipelines,68000
+Machine Learning Engineer,Amazon,Chennai,Python;Scikit-learn;Machine Learning;SQL,46000
+Data Scientist,Amazon,Chennai,Python;Statistics;NumPy;Deep Learning,70000
+Python Developer,Flipkart,Chennai,Python;Django;SQL;Git,38000
+Software Engineer,Infosys,Mumbai,Python;DSA;OOP;Git,70000
+Machine Learning Engineer,Google,Delhi,Python;TensorFlow;Deep Learning;NumPy,43000
+Data Engineer,Microsoft,Hyderabad,Python;Spark;SQL;Docker,52000
+Data Engineer,Zoho,Chennai,Python;SQL;ETL;AWS,43000
+Software Engineer,IBM,Delhi,Python;DSA;OOP;Git,58000
+Python Developer,Google,Hyderabad,Python;OOP;SQL;Docker,25000
+AI Engineer,Microsoft,Noida,Python;PyTorch;NLP;NumPy,74000
