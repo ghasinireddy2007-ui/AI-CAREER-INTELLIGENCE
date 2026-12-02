@@ -116,6 +116,22 @@ The project uses job-posting data containing information such as:
 - Skill demand counts are keyword-based and may not represent every skill requirement.
 - Missing salary information limits salary analysis.
 
+  ### Dataset Source & Attribution
+
+**Dataset:** Job Postings 2026: India and United States  
+**Publisher:** Fliar BI  
+**Source:** https://fliarbi.com/datasets/job-postings-2026/  
+**Dataset size:** 100,009 records (free sample)  
+**Coverage:** January–June 2026  
+**Countries:** India and United States  
+**Licence:** CC BY-NC 4.0
+
+The dataset contains job titles, company names, locations, skills, experience requirements, and salary information.
+
+This project uses the free sample for educational and portfolio purposes. The dataset was cleaned and processed before analysis.
+
+**Attribution:** Dataset provided by Fliar BI under the Creative Commons Attribution-NonCommercial 4.0 International licence.
+
 
 ## 🎯 Objective
 
