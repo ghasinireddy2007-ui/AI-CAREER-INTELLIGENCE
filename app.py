@@ -94,7 +94,7 @@ def load_real_jobs():
 try:
     df = load_jobs()
     real_df = load_real_jobs()
-
+    
 except Exception as error:
     st.error(f"Unable to load project data: {error}")
     st.stop()
@@ -512,7 +512,7 @@ if page == "🏠 Dashboard":
             predicted_salary = salary_model.predict(input_data)[0]
 
             st.success(
-                f"Estimated sample-dataset salary: "
+                f"Estimated Monthly Salary (INR): ₹"
                 f"{predicted_salary:,.2f}"
             )
 
@@ -650,7 +650,6 @@ elif page == "📊 Job Market Analysis":
             "Companies",
             market_df["company"].nunique()
         )
-
         valid_salary = market_df["salary"].dropna()
 
         col3.metric(
