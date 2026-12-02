@@ -87,6 +87,36 @@ Skill-demand results are based on keyword mentions in the available dataset and 
 
 Salary prediction results are experimental and depend on the training dataset.
 
+## 📂 Dataset & Methodology
+
+### Dataset
+The project uses job-posting data containing information such as:
+- Job titles and company names
+- Locations and countries
+- Required skills
+- Experience requirements
+- Available salary records
+
+### Data Preprocessing
+- Loaded and processed datasets using Pandas.
+- Handled missing values in important columns.
+- Cleaned and standardized selected fields.
+- Converted salary values into numeric format where available.
+- Prepared job descriptions and skill information for analysis.
+
+### Machine Learning Techniques
+- **TF-IDF:** Converts textual job information into numerical features.
+- **Cosine Similarity:** Measures similarity between user skills and job postings.
+- **Random Forest Regressor:** Used for experimental salary prediction.
+- **Model Evaluation:** MAE and R² are used to evaluate salary prediction performance.
+
+### Important Limitations
+- Salary predictions are experimental and depend on the available training data.
+- Job recommendations are based on skill similarity, not hiring probability.
+- Skill demand counts are keyword-based and may not represent every skill requirement.
+- Missing salary information limits salary analysis.
+
+
 ## 🎯 Objective
 
 The objective of this project is to combine data analytics and machine learning to build an interactive tool that helps users explore career opportunities and identify skills they may want to develop.
